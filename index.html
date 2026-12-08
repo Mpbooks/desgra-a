@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#dce1e9">
+<title>Inside Phone — como um celular funciona</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('rvon')</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+
+<!-- 1 · INTRODUÇÃO -->
+<section class="panel" id="s0">
+  <div class="strip"><span class="brand"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 5l9 7-9 7zM22 5l-9 7 9 7z"/></svg>INSIDE PHONE</span><i></i><span class="aud">Guia visual — como funciona um celular</span></div>
+  <div class="hero">
+    <span class="orb" style="width:44px;height:44px;left:2%;top:-4px;--t:6s"></span>
+    <span class="orb" style="width:26px;height:26px;right:5%;top:42%;--t:8s"></span>
+    <div class="art hsw" data-auto>
+      <div class="stage">
+        <div class="ph"><img src="img/explodido.png" alt="Celular desmontado com todas as peças separadas" onerror="fb(this)"><div class="fb">Coloque a imagem em img/explodido.png</div></div>
+        <button class="hs lt" style="left:10%;top:52%" data-n="Tela OLED" data-d="O vidro, a grade que sente o dedo e os pixels que emitem luz própria." data-go="2">1</button>
+        <button class="hs lt" style="left:34%;top:50%" data-n="Chassi metálico" data-d="Estrutura que dá rigidez, espalha o calor e tem laterais que funcionam como antenas." data-go="8">2</button>
+        <button class="hs lt" style="left:48%;top:62%" data-n="Bateria" data-d="Guarda energia em reações químicas reversíveis de íons de lítio." data-go="6">3</button>
+        <button class="hs lt" style="left:62%;top:42%" data-n="Placa principal" data-d="Onde ficam o processador, as memórias e os chips de rádio, todos soldados e conectados." data-go="4">4</button>
+        <button class="hs lt" style="left:58.5%;top:10%" data-n="Câmeras" data-d="Lentes, sensor de imagem e motor de foco que transformam luz em números." data-go="3">5</button>
+        <button class="hs lt" style="left:71%;top:12%" data-n="Alto-falante e microfones" data-d="Peças pequenas nas bordas que reproduzem e captam o som." data-go="7">6</button>
+        <button class="hs lt" style="left:90%;top:52%" data-n="Tampa traseira" data-d="Protege tudo e, sendo de vidro ou plástico, deixa passar os sinais de rádio." data-go="8">7</button>
+      </div>
+      <div class="hscap lt"><b>Toque nos pontos numerados</b><span>Cada número é uma peça do celular. Toque em um para ver o que ela faz.</span></div>
+    </div>
+    <div class="txt">
+      <h1>Por dentro<br>do celular</h1>
+      <p class="sub">Cada peça faz uma coisa simples. Juntas, formam um computador que cabe no bolso. Aperte o play e deixe a página guiar você.</p>
+      <div class="pills"><a class="po fill" href="#s2">Tela</a><a class="po" href="#s3">Câmera</a><a class="po" href="#s4">Placa-mãe</a><a class="po" href="#s5">Chips</a><a class="po" href="#s6">Bateria</a><a class="po" href="#s7">Som</a></div>
+    </div>
+    <div class="wm">ANATOMIA</div>
+  </div>
+  <div class="foot"><i></i><b></b></div>
+</section>
+
+<!-- 2 · VISÃO GERAL -->
+<section class="panel" id="s1">
+  <div class="strip"><span class="brand"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 5l9 7-9 7zM22 5l-9 7 9 7z"/></svg>INSIDE PHONE</span><i></i><span class="aud">Visão geral</span></div>
+  <div class="hl"><h2>Tudo segue o mesmo caminho</h2><i></i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 5l9 7-9 7zM22 5l-9 7 9 7z"/></svg></div>
+  <p class="lead" style="max-width:720px;margin-bottom:20px">Pense em tirar uma foto: a luz entra pela câmera, vira números, o processador melhora a imagem, a tela mostra o resultado e o armazenamento guarda o arquivo. Todo o celular repete este ciclo de quatro etapas, milhares de vezes por segundo.</p>
+  <div class="flowgrid">
+    <div class="cd st" style="--i:0"><b class="n">01 · Entrada</b><p>O dedo toca o vidro, a luz entra pela câmera, o som chega ao microfone. Sensores transformam tudo isso em sinais elétricos.</p></div>
+    <div class="cd dk st" style="--i:1"><b class="n">02 · Energia</b><p>A bateria entrega corrente estável, e a placa principal distribui a tensão certa para cada chip.</p></div>
+    <div class="chrome"><span>Milhares de ciclos por segundo</span></div>
+    <div class="cd dk st" style="--i:2"><b class="n">03 · Processamento</b><p>O chip lê zeros e uns, executa o aplicativo, decide o que fazer e guarda o que for preciso na memória.</p></div>
+    <div class="cd st" style="--i:3"><b class="n">04 · Saída</b><p>A tela acende milhões de pontos de luz e o alto-falante faz o ar vibrar. Você percebe o resultado.</p></div>
+  </div>
+  <div class="foot"><i></i><b></b></div>
+</section>
+
+<!-- 3 · TELA -->
+<section class="panel" id="s2">
+  <div class="strip"><span class="brand"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 5l9 7-9 7zM22 5l-9 7 9 7z"/></svg>INSIDE PHONE</span><i></i><span class="aud">Peça 01 — Display</span></div>
+  <div class="hl"><h2>A tela: onde você vê e toca</h2><i></i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 5l9 7-9 7zM22 5l-9 7 9 7z"/></svg></div>
+  <div class="split">
+    <div class="tile"><span class="tag">OLED + touch</span><span class="no">01</span>
+      <div class="ph"><img src="img/tela.png" alt="Tela do celular em camadas" onerror="fb(this)"><div class="fb">Coloque a imagem em img/tela.png</div></div></div>
+    <div class="col">
+      <p class="lead">Uma pilha de camadas com menos de 1 mm: o vidro protege, a grade de toque sente o dedo e o painel OLED acende cada pixel por conta própria. Escolha uma camada, ou clique nela no desenho.</p>
+      <div class="seg" id="segTela"><button class="on" data-i="0">Vidro</button><button data-i="1">Toque</button><button data-i="2">OLED</button><button data-i="3">Cabo flex</button></div>
+      <svg class="stack" id="stack" viewBox="0 0 360 218" role="img" aria-label="Camadas da tela, de cima para baixo: vidro, toque, OLED e cabo flexível"></svg>
+      <div class="box" id="boxTela"></div>
+    </div>
+  </div>
+  <div class="labs c3">
+    <div class="lab"><h4>Como a tela sente o dedo <em>Interativo</em></h4>
+      <div class="tg" id="tg" aria-label="Grade de eletrodos do touch"></div>
+      <p class="out" id="tgOut">Passe o dedo ou o mouse sobre a grade.</p>
+      <p class="hint">Cada cruzamento é um minúsculo capacitor. O dedo rouba parte do campo elétrico ali e a capacitância cai. O chip acha o centro dessa mancha escura e descobre onde você tocou.</p></div>
+    <div class="lab"><h4>Cada pixel são 3 luzes <em>Misture</em></h4>
+      <div class="sw" id="sw"></div>
+      <div class="px" id="px" aria-label="Pixels ampliados mostrando subpixels vermelho, verde e azul"></div>
+      <div class="rgbs">
+        <label><span style="color:#d6453d">R</span><input type="range" id="rR" min="0" max="255" value="255"><output id="vR">255</output></label>
+        <label><span style="color:#2f9e55">G</span><input type="range" id="rG" min="0" max="255" value="140"><output id="vG">140</output></label>
+        <label><span style="color:#3b6ee0">B</span><input type="range" id="rB" min="0" max="255" value="60"><output id="vB">60</output></label>
+      </div>
+      <div class="row" id="rgbPre"><button class="po sm" data-c="255,255,255">Branco</button><button class="po sm" data-c="0,0,0">Preto</button><button class="po sm" data-c="255,220,0">Amarelo</button><button class="po sm" data-c="0,200,220">Ciano</button></div>
+      <p class="hint" id="rgbHint"></p></div>
+    <div class="lab"><h4>Taxa de atualização <em>Compare</em></h4>
+      <div class="rf" id="rf"><i id="rfb"></i></div>
+      <div class="seg" id="segHz"><button data-h="15">15 Hz</button><button data-h="30">30 Hz</button><button data-h="60" class="on">60 Hz</button><button data-h="120">120 Hz</button></div>
+      <p class="out" id="hzOut"></p>
+      <p class="hint">Quanto mais quadros por segundo, menores os saltos entre uma imagem e outra, e mais suave parece o movimento. Se o seu aparelho atualiza só a 60 Hz, o teste de 120 Hz vai parecer igual ao de 60.</p></div>
+  </div>
+  <div class="stats">
+    <div><b>2 mi+</b><strong>Pixels</strong><span>cada um com subpixels vermelho, verde e azul</span></div>
+    <div><b>60–120 Hz</b><strong>Atualização</strong><span>a imagem é redesenhada até 120 vezes por segundo</span></div>
+    <div><b>0 W</b><strong>No preto</strong><span>pixel preto no OLED fica apagado e não gasta energia</span></div>
+  </div>
+  <div class="foot"><i></i><b></b></div>
+</section>
+
+<!-- 4 · CÂMERA -->
+<section class="panel" id="s3">
+  <div class="strip"><span class="brand"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 5l9 7-9 7zM22 5l-9 7 9 7z"/></svg>INSIDE PHONE</span><i></i><span class="aud">Peça 02 — Câmera</span></div>
+  <div class="hl"><h2>A câmera: luz que vira dado</h2><i></i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 5l9 7-9 7zM22 5l-9 7 9 7z"/></svg></div>
+  <div class="split rev">
+    <div class="tile"><span class="tag">Módulo + sensor CMOS</span><span class="no">02</span>
+      <div class="ph"><img src="img/camera.png" alt="Módulo da câmera" onerror="fb(this)"><div class="fb">Coloque a imagem em img/camera.png</div></div></div>
+    <div class="col">
+      <p class="lead">Quando um fóton atinge o silício do sensor, libera um elétron (efeito fotoelétrico). Mais luz, mais elétrons guardados naquele pixel. É assim que a luz vira número.</p>
+      <div class="g2">
+        <div class="cd"><b class="n">01</b><p>As lentes dobram a luz (refração) e formam a imagem nítida sobre o sensor.</p></div>
+        <div class="cd dk"><b class="n">02</b><p>Filtro Bayer: cada pixel mede só vermelho, verde ou azul.</p></div>
+        <div class="cd dk"><b class="n">03</b><p>A carga vira tensão e um conversor a transforma em um número.</p></div>
+        <div class="cd"><b class="n">04</b><p>O processador de imagem estima as cores que faltam, tira ruído e monta a foto.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="labs c3">
+    <div class="lab"><h4>O caminho da luz <em>Animado</em></h4>
+      <svg class="lp" viewBox="0 0 330 190" role="img" aria-label="Raios de luz atravessando a lente e chegando ao sensor">
+        <line x1="8" y1="100" x2="322" y2="100" stroke="#0e0f12" stroke-opacity=".18" stroke-dasharray="2 4"/>
+        <path d="M30 100V45M30 45l-6 10M30 45l6 10" fill="none" stroke="#0e0f12" stroke-width="3" stroke-linecap="round"/>
+        <path d="M150 34Q172 100 150 166Q128 100 150 34Z" fill="rgba(14,15,18,.14)" stroke="#0e0f12" stroke-width="2"/>
+        <g class="rays"><polyline points="30,45 150,45 270,155"/><polyline points="30,45 270,155"/><polyline points="30,45 150,72 270,155"/></g>
+        <g class="rays fl"><polyline points="30,45 150,45 270,155"/><polyline points="30,45 270,155"/><polyline points="30,45 150,72 270,155"/></g>
+        <path d="M265 100V155M265 155l-5-9M265 155l5-9" fill="none" stroke="#0e0f12" stroke-opacity=".7" stroke-width="2.4" stroke-linecap="round"/>
+        <rect x="272" y="26" width="9" height="148" rx="2" fill="#0e0f12"/>
+        <text x="30" y="120" text-anchor="middle">objeto</text>
+        <text x="150" y="182" text-anchor="middle">lente</text>
+        <text x="277" y="18" text-anchor="middle">sensor</text>
+        <text x="256" y="174" text-anchor="end">imagem invertida</text>
+      </svg>
+      <p class="hint">A lente curva os raios para que todos os que saem de um mesmo ponto do objeto cheguem ao mesmo ponto do sensor. A imagem chega de cabeça para baixo, e o processador a desvira.</p></div>
+    <div class="lab"><h4>Quanta luz entrou <em>Arraste</em></h4>
+      <div class="bkw"><div class="rain" id="rain"></div><div class="bk" id="bk"><div class="fill" id="bkf"></div></div></div>
+      <input type="range" id="lux" min="0" max="100" value="45" aria-label="Quantidade de luz">
+      <p class="out" id="luxOut"></p>
+      <p class="hint">Cada pixel é um balde que junta elétrons. O conversor lê quanto o balde encheu e transforma em um número de 0 a 1023. Se transborda, o pixel estoura e vira branco puro. Valores ilustrativos.</p></div>
+    <div class="lab"><h4>O sensor é daltônico <em>Compare</em></h4>
+      <div class="cvw"><canvas id="cvF" width="32" height="24"></canvas><canvas id="cvM" class="mo" width="32" height="24"></canvas></div>
+      <div class="seg" id="segBay"><button data-m="m" class="on">O que o sensor mede</button><button data-m="f">Foto reconstruída</button></div>
+      <p class="out" id="bayOut"></p>
+      <p class="hint">Cada pixel mede uma só cor (padrão Bayer, com o dobro de verdes). O processador estima as duas que faltam olhando os vizinhos: é o demosaico.</p></div>
+  </div>
+  <div class="stats">
+    <div><b>VCM</b><strong>Foco</strong><span>ímãs e bobinas deslizam a lente para frente e para trás</span></div>
+    <div><b>OIS</b><strong>Estabilização</strong><span>o giroscópio sente a tremida e a lente compensa</span></div>
+    <div><b>MIPI</b><strong>Conexão</strong><span>os contatos dourados do cabo levam os dados ao chip</span></div>
+  </div>
+  <div class="foot"><i></i><b></b></div>
+</section>
+
+<!-- 5 · PLACA-MÃE -->
+<section class="panel" id="s4">
+  <div class="strip"><span class="brand"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 5l9 7-9 7zM22 5l-9 7 9 7z"/></svg>INSIDE PHONE</span><i></i><span class="aud">Peça 03 — Placa-mãe</span></div>
+  <div class="hl"><h2>A placa-mãe: onde tudo se conecta</h2><i></i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 5l9 7-9 7zM22 5l-9 7 9 7z"/></svg></div>
+  <div class="split">
+    <div class="tile dk hsw" data-auto><span class="tag">Placa principal (PCB)</span><span class="no">03</span>
+      <div class="stage">
+        <div class="ph"><img src="img/placa-mae.jpg" alt="Placa principal de um celular com chips soldados" onerror="fb(this)"><div class="fb">Coloque a imagem em img/placa-mae.jpg</div></div>
+        <button class="hs" style="left:54.3%;top:21.8%" data-n="Processador (SoC)" data-d="Costuma ser o chip grande: reúne CPU, GPU e NPU. A memória RAM muitas vezes fica empilhada em cima dele.">1</button>
+        <button class="hs" style="left:75%;top:28.5%" data-n="Chips de comunicação" data-d="Cuidam de rede móvel, Wi-Fi e Bluetooth: convertem dados em ondas de rádio e de volta.">2</button>
+        <button class="hs" style="left:65.7%;top:42.7%" data-n="Blindagem metálica" data-d="Lata de metal que isola circuitos sensíveis de interferência e ajuda a espalhar o calor.">3</button>
+        <button class="hs" style="left:52.4%;top:65.6%" data-n="Armazenamento e memória" data-d="Os chips largos de baixo costumam ser a memória flash UFS, que guarda seus arquivos, e a RAM.">4</button>
+        <button class="hs" style="left:42.1%;top:43.5%" data-n="Gerenciamento de energia" data-d="Chips menores distribuem tensões diferentes para cada parte e controlam a carga da bateria.">5</button>
+        <button class="hs" style="left:72.6%;top:54%" data-n="Contatos dourados" data-d="Banhados a ouro, que não oxida. Levam sinais da placa para antenas e outros módulos.">6</button>
+        <button class="hs" style="left:15.7%;top:56.5%" data-n="Conectores flex" data-d="Encaixes para os cabos laranja que ligam bateria, tela e câmeras à placa.">7</button>
+        <button class="hs" style="left:87.9%;top:20.6%" data-n="Furos de parafuso" data-d="Fixam a placa no chassi e também ligam o terra elétrico da placa ao metal da estrutura.">8</button>
+      </div>
+      <div class="hscap"><b>Toque nos pontos numerados</b><span>A função exata de cada chip muda de um modelo para outro. Aqui estão as regiões que quase todo celular tem.</span></div>
+    </div>
+    <div class="col">
+      <p class="lead">A placa-mãe é uma cidade vista de cima: os prédios pretos são chips e, ao redor, há mais de mil peças minúsculas. Por dentro ela é um sanduíche de cobre e fibra de vidro, que leva sinais e energia a todos eles.</p>
+      <div class="lab"><h4>Por dentro da placa <em>Corte lateral</em></h4>
+        <svg class="pcb" viewBox="0 0 500 215" role="img" aria-label="Corte lateral de uma placa de circuito: um sinal sai de um chip, desce por uma via, atravessa uma camada interna e sobe até outro chip">
+          <rect x="40" y="40" width="80" height="26" rx="3" fill="#15161a"/><text x="80" y="57" text-anchor="middle" style="fill:#fff">Chip A</text>
+          <rect x="290" y="40" width="80" height="26" rx="3" fill="#15161a"/><text x="330" y="57" text-anchor="middle" style="fill:#fff">Chip B</text>
+          <g fill="#aeb3bf" stroke="#0e0f12" stroke-width=".8"><circle cx="50" cy="71" r="3.6"/><circle cx="70" cy="71" r="3.6"/><circle cx="90" cy="71" r="3.6"/><circle cx="110" cy="71" r="3.6"/><circle cx="300" cy="71" r="3.6"/><circle cx="320" cy="71" r="3.6"/><circle cx="340" cy="71" r="3.6"/><circle cx="360" cy="71" r="3.6"/></g>
+          <text x="205" y="62" text-anchor="middle">esferas de solda (BGA)</text>
+          <rect x="20" y="76" width="350" height="112" fill="#d3d8e2" stroke="#0e0f12" stroke-width="1"/>
+          <g fill="#c8793a"><rect x="45" y="76" width="85" height="4"/><rect x="280" y="76" width="90" height="4"/><rect x="20" y="108" width="104" height="4"/><rect x="136" y="108" width="138" height="4"/><rect x="286" y="108" width="84" height="4"/><rect x="130" y="140" width="150" height="4"/><rect x="20" y="172" width="350" height="4"/><rect x="128" y="78" width="4" height="66"/><rect x="278" y="78" width="4" height="66"/></g>
+          <text x="380" y="81">Camada 1: trilhas</text><text x="380" y="113">Camada 2: terra</text><text x="380" y="145">Camada 3: trilhas</text><text x="380" y="177">Camada 4: energia</text>
+          <text x="136" y="127">via</text><text x="286" y="127">via</text>
+          <text x="205" y="202" text-anchor="middle" style="fill:#5d636e">fibra de vidro isolando cada camada de cobre</text>
+          <circle class="sig" r="5" fill="#ffc533" stroke="#0e0f12" stroke-width="1.2"><animateMotion dur="3.4s" repeatCount="indefinite" path="M90 78H130V142H280V78H320"/></circle>
+        </svg>
+        <p class="hint">Um sinal sai do chip A, corre por uma trilha, desce por uma via (um furo preenchido de cobre) até a camada 3, atravessa a placa e sobe por outra via até o chip B.</p></div>
+      <div class="g2">
+        <div class="cd dk"><b class="n">Multicamada</b><p>De 8 a 12 camadas de cobre ou mais, empilhadas com fibra de vidro. Cada camada tem uma função.</p></div>
+        <div class="cd"><b class="n">Solda BGA</b><p>Os chips grandes são soldados por baixo, por esferas de solda em grade. Sem pinos.</p></div>
+        <div class="cd"><b class="n">Peças passivas</b><p>Resistores, capacitores e indutores com menos de 1 mm filtram ruído e estabilizam a tensão.</p></div>
+        <div class="cd dk"><b class="n">Blindagem</b><p>Latas de metal protegem circuitos sensíveis de interferência e ajudam a espalhar calor.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="stats">
+    <div><b>8–12+</b><strong>Camadas</strong><span>de cobre dentro de uma placa mais fina que uma moeda</span></div>
+    <div><b>&lt; 0,1 mm</b><strong>Trilhas</strong><span>largura de dezenas de micrômetros, mais fina que um fio de cabelo</span></div>
+    <div><b>1000+</b><strong>Componentes</strong><span>soldados na mesma placa, entre chips e peças minúsculas</span></div>
+  </div>
+  <div class="foot"><i></i><b></b></div>
+</section>
+
+<!-- 6 · CHIPS -->
+<section class="panel" id="s5">
+  <div class="strip"><span class="brand"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 5l9 7-9 7zM22 5l-9 7 9 7z"/></svg>INSIDE PHONE</span><i></i><span class="aud">Peça 04 — Chips</span></div>
+  <div class="hl"><h2>O chip: cérebro e memória</h2><i></i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 5l9 7-9 7zM22 5l-9 7 9 7z"/></svg></div>
+  <div class="split rev">
+    <div class="tile"><span class="tag">SoC · RAM · UFS · 5G</span><span class="no">04</span>
+      <div class="ph"><img src="img/chip.png" alt="Chip do celular" onerror="fb(this)"><div class="fb">Coloque a imagem em img/chip.png</div></div></div>
+    <div class="col">
+      <p class="lead">O transistor é um interruptor controlado por eletricidade: ligado vale 1, desligado vale 0. Bilhões deles formam portas lógicas que somam, comparam e decidem. Toda foto, música ou jogo é uma longa sequência de zeros e uns.</p>
+      <div class="bits" id="bits">01001000 01101001 00100001</div>
+      <div class="g2">
+        <div class="cd dk"><b class="n">CPU</b><p>Executa as instruções dos apps, passo a passo, bilhões de vezes por segundo.</p></div>
+        <div class="cd"><b class="n">GPU</b><p>Faz milhares de contas em paralelo para desenhar gráficos.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="g3" style="margin-top:14px">
+    <div class="cd"><b class="n">NPU</b><p>Acelera inteligência artificial: reconhece rosto, voz e objetos nas fotos.</p></div>
+    <div class="cd dk"><b class="n">RAM</b><p>Rápida e volátil: cada bit é uma carga num capacitor que vaza. Sem energia, apaga.</p></div>
+    <div class="cd"><b class="n">UFS</b><p>Memória flash: prende elétrons em células e guarda seus arquivos até com o celular desligado.</p></div>
+  </div>
+  <div class="labs c2">
+    <div class="lab"><h4>O transistor é um interruptor <em>Clique</em></h4>
+      <svg class="tr" id="tr" viewBox="0 0 330 150" role="img" aria-label="Um transistor ligando e desligando uma lâmpada">
+        <rect x="8" y="55" width="28" height="40" rx="4" fill="#0e0f12"/><text x="22" y="79" text-anchor="middle" style="fill:#fff">pilha</text>
+        <path d="M36 75H100M170 75H252M270 93V128H22V95" fill="none" stroke="#0e0f12" stroke-width="2"/>
+        <path class="cur" d="M36 75H252M270 93V128H22V95"/>
+        <circle cx="100" cy="75" r="4" fill="#0e0f12"/><circle cx="170" cy="75" r="4" fill="#0e0f12"/>
+        <line class="lev" x1="100" y1="75" x2="170" y2="75" stroke="#0e0f12" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M135 22V50" stroke="#0e0f12" stroke-width="1.6" stroke-dasharray="3 3" fill="none"/><text x="135" y="14" text-anchor="middle">porta (gate)</text>
+        <circle class="lamp" cx="270" cy="75" r="18"/><text class="big" id="trOut" x="270" y="81" text-anchor="middle">0</text>
+      </svg>
+      <div class="row"><button class="po fill" id="gateBtn" aria-pressed="false">Aplicar tensão na porta</button></div>
+      <p class="out" id="trTxt">Porta sem tensão: circuito aberto, saída 0.</p>
+      <p class="hint">Um transistor real faz o mesmo, sem nenhuma peça móvel: a tensão na porta cria um canal por onde a corrente passa. É um interruptor com poucas dezenas de nanômetros.</p></div>
+    <div class="lab"><h4>Somar em binário <em>Clique nos bits</em></h4>
+      <div class="bitrow"><span class="l">A</span><button class="bt" data-r="a" data-k="3">0</button><button class="bt" data-r="a" data-k="2">0</button><button class="bt" data-r="a" data-k="1">0</button><button class="bt" data-r="a" data-k="0">0</button><span class="dec" id="decA">0</span></div>
+      <div class="bitrow"><span class="l">B</span><button class="bt" data-r="b" data-k="3">0</button><button class="bt" data-r="b" data-k="2">0</button><button class="bt" data-r="b" data-k="1">0</button><button class="bt" data-r="b" data-k="0">0</button><span class="dec" id="decB">0</span></div>
+      <div class="bitrow res"><span class="l">=</span><div class="bt cy" id="rs4">0</div><div class="bt" id="rs3">0</div><div class="bt" id="rs2">0</div><div class="bt" id="rs1">0</div><div class="bt" id="rs0">0</div><span class="dec" id="decS">0</span></div>
+      <div class="row"><button class="po sm" id="addRnd">Sortear</button></div>
+      <p class="out" id="addOut"></p>
+      <p class="hint">Cada bit vale o dobro do anterior (1, 2, 4, 8). A caixa tracejada é o “vai um”. Seu celular faz contas assim, bilhões de vezes por segundo, com portas lógicas feitas de transistores.</p></div>
+    <div class="lab"><h4>O ciclo da CPU <em>Em loop</em></h4>
+      <div class="cyc"><div style="--i:0"><b>1 · Buscar</b>pega a instrução na memória</div><div style="--i:1"><b>2 · Decodificar</b>entende o que fazer</div><div style="--i:2"><b>3 · Executar</b>a unidade de cálculo age</div><div style="--i:3"><b>4 · Guardar</b>salva o resultado</div></div>
+      <p class="hint">Um processador de 3 GHz dá 3 bilhões de pulsos por segundo, com vários núcleos e várias instruções em andamento ao mesmo tempo. Por isso parece que ele faz tudo de uma vez.</p></div>
+    <div class="lab"><h4>Pirâmide de memória <em>Velocidade</em></h4>
+      <div class="mh" id="mh">
+        <div><span><b>Registradores</b>poucos KB</span><span class="bar"><i data-w="100"></i></span><em>~0,3 ns</em></div>
+        <div><span><b>Cache</b>alguns MB</span><span class="bar"><i data-w="80"></i></span><em>~1–10 ns</em></div>
+        <div><span><b>RAM</b>8–16 GB</span><span class="bar"><i data-w="52"></i></span><em>~100 ns</em></div>
+        <div><span><b>UFS (flash)</b>128 GB–1 TB</span><span class="bar"><i data-w="18"></i></span><em>~100 µs</em></div>
+      </div>
+      <p class="hint">Barra maior = acesso mais rápido. Quanto mais perto da CPU, mais rápida e cara é a memória, por isso ela é menor. Valores aproximados.</p></div>
+  </div>
+  <div class="stats">
+    <div><b>3–5 nm</b><strong>Processo</strong><span>nome comercial da fabricação; as estruturas reais têm dezenas de nanômetros</span></div>
+    <div><b>~15 bi</b><strong>Transistores</strong><span>em um processador topo de linha</span></div>
+    <div><b>5G</b><strong>Modem</strong><span>converte dados em ondas de rádio e vice-versa</span></div>
+  </div>
+  <div class="foot"><i></i><b></b></div>
+</section>
+
+<!-- 7 · BATERIA -->
+<section class="panel" id="s6">
+  <div class="strip"><span class="brand"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 5l9 7-9 7zM22 5l-9 7 9 7z"/></svg>INSIDE PHONE</span><i></i><span class="aud">Peça 05 — Bateria</span></div>
+  <div class="hl"><h2>A bateria: energia guardada em química</h2><i></i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 5l9 7-9 7zM22 5l-9 7 9 7z"/></svg></div>
+  <div class="split">
+    <div class="tile"><span class="tag">Íon-lítio · 3,87 V</span><span class="no">05</span>
+      <div class="ph"><img src="img/bateria.png" alt="Bateria de íon de lítio" onerror="fb(this)"><div class="fb">Coloque a imagem em img/bateria.png</div></div></div>
+    <div class="col">
+      <p class="lead">Dois eletrodos separados por um eletrólito. Os íons de lítio vão e voltam; os elétrons não atravessam o eletrólito e são obrigados a passar pelo circuito. Essa passagem é a corrente que alimenta o celular.</p>
+      <div class="seg" id="segBat"><button class="on" data-m="dis">Descarregando</button><button data-m="chg">Carregando</button></div>
+      <svg class="bsv" id="bsv" viewBox="0 0 560 230">
+        <rect class="blk" x="20" y="60" width="150" height="140" rx="14"/>
+        <rect class="blk2" x="390" y="60" width="150" height="140" rx="14"/>
+        <rect x="170" y="60" width="220" height="140" fill="none" stroke="#0e0f12" stroke-dasharray="3 5"/>
+        <text x="95" y="132" text-anchor="middle" style="fill:#fff">ÂNODO</text><text x="95" y="148" text-anchor="middle" style="fill:#bbb;font-size:9px">grafite</text>
+        <text x="465" y="132" text-anchor="middle" style="fill:#fff">CÁTODO</text><text x="465" y="148" text-anchor="middle" style="fill:#eee;font-size:9px">óxido com lítio</text>
+        <text x="280" y="214" text-anchor="middle">ELETRÓLITO</text>
+        <path class="wire" d="M95 60V28H465V60"/>
+        <text id="bwl" x="280" y="18" text-anchor="middle">APARELHO CONSOME A CORRENTE</text>
+        <circle class="ion" cx="190" cy="88" r="9" style="animation-delay:0s"/>
+        <circle class="ion" cx="190" cy="118" r="9" style="animation-delay:-.8s"/>
+        <circle class="ion" cx="190" cy="148" r="9" style="animation-delay:-1.6s"/>
+        <circle class="ion" cx="190" cy="178" r="9" style="animation-delay:-2.4s"/>
+        <text x="280" y="110" text-anchor="middle" style="font-size:10px">Li⁺ →</text>
+      </svg>
+      <div class="meter">
+        <label><span>Capacidade (Ah × 3,87 V = Wh)</span><span class="o" id="mah">3200 mAh</span></label>
+        <input type="range" id="cap" min="2000" max="6000" step="100" value="3200">
+        <div>Energia: <span class="o" id="wh">12,38 Wh</span></div>
+        <div class="bar"><i id="bbar"></i></div>
+        <label style="margin-top:6px"><span>O que o celular está fazendo?</span></label>
+        <div class="seg" id="segUse"><button data-w="0.12" data-n="em espera">Espera</button><button data-w="0.5" data-n="tocando música">Música</button><button data-w="1.5" data-n="assistindo vídeo" class="on">Vídeo</button><button data-w="3" data-n="gravando vídeo">Câmera</button><button data-w="5" data-n="jogando">Jogo</button></div>
+        <div>Duração estimada: <span class="o" id="hrs"></span></div>
+        <div class="bar dr" id="drBar"><i></i></div>
+        <small>Descarga em câmera rápida. Estimativa didática com consumos médios aproximados: Wh ÷ watts.</small>
+      </div>
+    </div>
+  </div>
+  <div class="stats">
+    <div><b>BMS</b><strong>Proteção</strong><span>circuito que vigia temperatura, tensão e corrente</span></div>
+    <div><b>500–1000</b><strong>Ciclos</strong><span>de carga até a bateria perder cerca de 20% da capacidade</span></div>
+    <div><b>♻</b><strong>Descarte</strong><span>nunca perfure ou queime: leve a um ponto de reciclagem</span></div>
+  </div>
+  <div class="foot"><i></i><b></b></div>
+</section>
+
+<!-- 8 · SOM -->
+<section class="panel" id="s7">
+  <div class="strip"><span class="brand"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 5l9 7-9 7zM22 5l-9 7 9 7z"/></svg>INSIDE PHONE</span><i></i><span class="aud">Peça 06 — Som</span></div>
+  <div class="hl"><h2>Som: alto-falante e microfone</h2><i></i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 5l9 7-9 7zM22 5l-9 7 9 7z"/></svg></div>
+  <div class="split rev">
+    <div class="tile dk hsw" data-auto><span class="tag">Alto-falantes + microfones</span><span class="no">06</span>
+      <div class="stage">
+        <div class="ph"><img src="img/alto-falante.jpg" alt="Alto-falante principal, alto-falante de ouvido e microfones de um celular" onerror="fb(this)"><div class="fb">Coloque a imagem em img/alto-falante.jpg</div></div>
+        <button class="hs" style="left:34.5%;top:37%" data-n="Alto-falante principal" data-d="Um ímã e uma bobina empurram uma membrana dentro de uma pequena caixa acústica selada. É ele que toca música e o toque do celular.">1</button>
+        <button class="hs" style="left:46.2%;top:77%" data-n="Alto-falante de ouvido" data-d="Menor e mais suave, fica perto do seu ouvido nas ligações. A telinha na frente protege contra poeira e sujeira.">2</button>
+        <button class="hs" style="left:76.2%;top:13.2%" data-n="Microfone (parte dourada)" data-d="Microfone MEMS de silício: uma membrana microscópica forma um capacitor com uma placa fixa.">3</button>
+        <button class="hs" style="left:76.2%;top:71.8%" data-n="Segundo microfone" data-d="Os celulares têm vários microfones. Um capta a voz, outro capta o ambiente, e o chip subtrai o ruído.">4</button>
+        <button class="hs" style="left:81.4%;top:29.3%" data-n="Cabo flexível" data-d="A película laranja leva o sinal elétrico entre o microfone e a placa principal, e dobra sem quebrar.">5</button>
+      </div>
+      <div class="hscap"><b>Toque nos pontos numerados</b><span>Veja cada peça de áudio. Logo abaixo tem um laboratório para você gerar som e ver a onda.</span></div>
+    </div>
+    <div class="col">
+      <p class="lead">Som é ar vibrando. O alto-falante transforma sinal elétrico em vibração, e o microfone faz o caminho inverso, transformando vibração em sinal elétrico.</p>
+      <div class="g2">
+        <div class="cd dk"><b class="n">Alto-falante</b><p>A corrente passa pela bobina, que vira um eletroímã. O ímã a empurra e puxa, e a membrana move o ar.</p></div>
+        <div class="cd"><b class="n">De ouvido</b><p>Um alto-falante pequeno, usado nas ligações, protegido por uma telinha.</p></div>
+        <div class="cd"><b class="n">Microfone MEMS</b><p>A membrana vibra, a distância até a placa fixa muda, e a capacitância varia. Um chip lê isso.</p></div>
+        <div class="cd dk"><b class="n">Anti-ruído</b><p>Um microfone capta o ambiente. O chip subtrai esse som da sua voz.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="labs">
+    <div class="lab"><h4>Laboratório do som <em>Ao vivo</em></h4>
+      <div class="soundgrid">
+        <div>
+          <svg class="spk" id="spk" viewBox="0 0 220 160" role="img" aria-label="Alto-falante vibrando ou microfone captando o som">
+            <g class="gs">
+              <rect x="12" y="52" width="48" height="56" rx="4" fill="#1b1c20"/><text x="36" y="84" text-anchor="middle" style="fill:#fff">ímã</text>
+              <g class="cone"><rect x="60" y="64" width="18" height="32" fill="#e8a14a" stroke="#0e0f12" stroke-width="1.2"/><polygon points="78,64 140,28 140,132 78,96" fill="#cfd3dc" stroke="#0e0f12" stroke-width="1.5"/></g>
+              <text x="69" y="118" text-anchor="middle">bobina</text><text x="112" y="24" text-anchor="middle">membrana</text>
+              <path class="arc" d="M150 62Q164 80 150 98"/><path class="arc" style="animation-delay:.3s" d="M164 52Q182 80 164 108"/><path class="arc" style="animation-delay:.6s" d="M178 42Q200 80 178 118"/>
+            </g>
+            <g class="gm">
+              <rect x="150" y="28" width="9" height="104" fill="#1b1c20"/><text x="154" y="20" text-anchor="middle">placa fixa</text>
+              <g class="dia"><path d="M100 28Q116 80 100 132" fill="none" stroke="#0e0f12" stroke-width="3.5"/></g><text x="100" y="20" text-anchor="middle">membrana</text>
+              <path class="arc" d="M32 62Q46 80 32 98"/><path class="arc" style="animation-delay:.3s" d="M46 52Q64 80 46 108"/><path class="arc" style="animation-delay:.6s" d="M60 42Q82 80 60 118"/>
+              <text x="125" y="150" text-anchor="middle">espaço entre as placas = capacitor</text>
+            </g>
+          </svg>
+          <p class="hint" id="spkCap" style="margin-top:6px">Toque em “Tocar tom” para ver a membrana do alto-falante vibrar. Aqui a câmera lenta ajuda: a vibração real é bem mais rápida.</p>
+        </div>
+        <div class="col" style="gap:10px">
+          <canvas class="osc" id="osc" aria-label="Osciloscópio mostrando a forma da onda"></canvas>
+          <div class="row"><button class="po fill" id="toneBtn">▶ Tocar tom</button><button class="po" id="micBtn">◉ Testar meu microfone</button></div>
+          <label class="row"><span class="out" style="min-width:86px">Frequência</span><input type="range" id="fr" min="100" max="2000" value="440" style="flex:1;min-width:120px"><output id="frO" class="out" style="min-width:64px;text-align:right">440 Hz</output></label>
+          <label class="row"><span class="out" style="min-width:86px">Volume</span><input type="range" id="vol" min="0" max="100" value="30" style="flex:1;min-width:120px"><output id="volO" class="out" style="min-width:64px;text-align:right">30%</output></label>
+          <div class="lvl" aria-label="Nível do microfone"><i id="lvl"></i></div>
+          <p class="out" id="sndOut">Comece com o volume baixo do aparelho. A onda abaixo é uma prévia do tom escolhido.</p>
+          <p class="hint">Frequência é quantas vezes por segundo a membrana vai e volta (hertz). Quanto maior, mais agudo o som. Em 100 Hz o alto-falante de um celular quase não soa: ele é pequeno demais para mover tanto ar. No teste do microfone, o som é analisado no seu aparelho e não é gravado nem enviado.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="stats">
+    <div><b>20 Hz–20 kHz</b><strong>Audição humana</strong><span>faixa de frequências que um ouvido jovem consegue perceber</span></div>
+    <div><b>48 kHz</b><strong>Amostragem</strong><span>o microfone é medido 48 mil vezes por segundo para virar números</span></div>
+    <div><b>3–4</b><strong>Microfones</strong><span>em muitos celulares, para voz, ambiente e vídeo</span></div>
+  </div>
+  <div class="foot"><i></i><b></b></div>
+</section>
+
+<!-- 9 · OUTRAS PEÇAS -->
+<section class="panel" id="s8">
+  <div class="strip"><span class="brand"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 5l9 7-9 7zM22 5l-9 7 9 7z"/></svg>INSIDE PHONE</span><i></i><span class="aud">Peças de apoio</span></div>
+  <div class="hl"><h2>O que mais existe lá dentro</h2><i></i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 5l9 7-9 7zM22 5l-9 7 9 7z"/></svg></div>
+  <div class="g3">
+    <div class="cd"><svg class="ic" viewBox="0 0 24 24"><path d="M4 7h16v10H4zM8 7V4h8v3"/></svg><b class="n">Chassi</b><p>Dá rigidez, espalha o calor do processador e, nas laterais, faixas plásticas separam trechos de metal que funcionam como antenas.</p></div>
+    <div class="cd dk"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3v18M7 8l5-5 5 5M5 14l7 7 7-7"/></svg><b class="n">Movimento</b><p>Acelerômetro e giroscópio medem aceleração e rotação com estruturas de silício microscópicas. É assim que a tela gira.</p></div>
+    <div class="cd"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.5"/><path d="M6 12a6 6 0 0 1 6-6M18 12a6 6 0 0 1-6 6M2.5 12A9.5 9.5 0 0 1 12 2.5M21.5 12a9.5 9.5 0 0 1-9.5 9.5"/></svg><b class="n">Antenas</b><p>Wi-Fi, Bluetooth, GPS e rede móvel convertem sinal elétrico em ondas de rádio. O GPS mede o tempo dos sinais de satélites.</p></div>
+    <div class="cd dk"><svg class="ic" viewBox="0 0 24 24"><path d="M3 9v6M6 7v10M18 7v10M21 9v6"/><rect x="9" y="6" width="6" height="12" rx="2"/></svg><b class="n">Vibração</b><p>Uma massa é empurrada por uma bobina e faz o aparelho tremer, para avisar notificações e dar resposta ao toque.</p></div>
+    <div class="cd"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg><b class="n">Luz e proximidade</b><p>Sensores apagam a tela quando você encosta o rosto e ajustam o brilho conforme a luz do ambiente.</p></div>
+    <div class="cd dk"><svg class="ic" viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="3"/><path d="M10 18h4"/></svg><b class="n">Tampa</b><p>Protege tudo e, por ser de vidro ou plástico, deixa passar os sinais de rádio. Em alguns modelos, permite carregar sem fio.</p></div>
+  </div>
+  <div class="foot"><i></i><b></b></div>
+</section>
+
+<!-- 10 · AGRADECIMENTOS -->
+<section class="panel dark" id="s9">
+  <div class="strip"><span class="brand"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 5l9 7-9 7zM22 5l-9 7 9 7z"/></svg>INSIDE PHONE</span><i></i><span class="aud">Encerramento</span></div>
+  <span class="orb" style="width:90px;height:90px;right:6%;top:70px;opacity:.95"></span>
+  <div class="big">Obrigado<br>por ouvir</div>
+  <p class="sub" style="margin-bottom:24px">Luz vira elétrons, toque vira campo elétrico, som vira vibração, tudo vira zeros e uns, e a bateria mantém a engrenagem girando. Um supercomputador de bolso, feito de peças simples.</p>
+  <div class="pills"><button class="po" onclick="Tour.goTo(0,true)">Ouvir de novo</button><a class="po" href="#s0">Voltar ao topo</a></div>
+  <div class="foot"><i></i><b></b></div>
+</section>
+
+</div>
+
+<!-- POP-UP -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
+  <div class="mcard">
+    <span class="orb" style="width:84px;height:84px;right:-18px;top:-18px"></span>
+    <span class="k">Fim da introdução</span>
+    <h3 id="mt">Vamos começar?</h3>
+    <p>Você pode continuar ouvindo que eu conduzo a página por cada peça, ou ler tudo no seu ritmo, com ou sem uma música calma de fundo.</p>
+    <button class="mb fill" id="mGo"><span>Continuar com a narração<small>A página rola sozinha acompanhando o áudio</small></span><span class="ar">→</span></button>
+    <button class="mb" id="mMus"><span>Vou ler sozinho, com música calma<small>Som ambiente suave, você controla no player</small></span><span class="ar">♪</span></button>
+    <button class="mb" id="mSil"><span>Vou ler sozinho, sem música<small>Silêncio total</small></span><span class="ar">○</span></button>
+  </div>
+</div>
+
+<!-- PLAYER -->
+<div class="dock" id="dock">
+  <button id="pp" aria-label="Reproduzir narração"><svg viewBox="0 0 24 24" id="ppi"><path d="M7 4l13 8-13 8z"/></svg></button>
+  <div class="di">
+    <small id="dstep">Narração guiada · 10 partes</small>
+    <b id="dtitle">Aperte play e a página conduz você</b>
+    <span class="cap" id="dcap"></span>
+    <div class="track"><i id="dfill"></i></div>
+  </div>
+  <div class="ctl">
+    <button id="prev" aria-label="Parte anterior">‹</button>
+    <button id="next" aria-label="Próxima parte">›</button>
+    <button id="spd" aria-label="Velocidade da narração" title="Velocidade da narração"> <span id="spdv">1×</span></button>
+    <button id="ccb" title="Legendas">CC</button>
+    <button id="mus" class="off" title="Música ambiente" aria-pressed="false">♪<span class="lbl"> Música</span></button>
+  </div>
+  <div class="dots" id="dots"></div>
+</div>
+
+<script src="js/roteiro.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
